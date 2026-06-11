@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Cosmos Books</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Marhey:wght@400;700&family=Open+Sans:wght@300;400&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="logo">
+            <img src="Astronauta.lua.png" />
+            <div class="logo-text">
+                <span>Cosmos</span>
+                <span>Books</span>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#">Destaques</a>
+            <a href="#">Livros</a>
+            <a href="#">Categorias</a>
+            <a href="#">Minha Estante</a>
+        </nav>
+
+        <div class="user-area">
+            <a href="#" class="btn-login">Login</a>
+            <a href="#" class="btn-user">Cadastro</a>
+        </div>
+
+    </header>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Cosmos Books</h1>
+            <p class="subtitulo">Sua biblioteca virtual para explorar universos através da leitura.</p>
+
+            <div class="search-box">
+                <input type="text" placeholder="Qual livro você procura?" />
+                <button>🔍</button>
+            </div>
+
+            <div id="sugestoes"></div>
+
+            <p class="descricao">
+                O Cosmos Books é uma biblioteca virtual onde você pode explorar, descobrir e adquirir livros digitais de diversos gêneros, tudo em um ambiente simples, acessível e envolvente.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ------------------- -->
+    <!-- LIVROS EM DESTAQUE -->
+    <!-- ------------------- -->
+
+    <section class="destaques">
+
+        <h2>Livros em destaque</h2>
+
+        <div class="categorias-lista">
+
+            <div class="card" data-destaque="populares">
+                Mais populares
+            </div>
+
+            <div class="card" data-destaque="lidos">
+                Mais lidos
+            </div>
+
+            <div class="card" data-destaque="novidades">
+                Novidades
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ------------------- -->
+    <!-- LIVROS À VENDA -->
+    <!-- ------------------- -->
+
+    <section class="loja">
+
+        <h2>Livros à venda</h2>
+
+        <div class="livros">
+
+            <div class="livro-card" id="assim-que-acaba" data-categoria="romance" data-destaque="populares" data-destaque="lidos">
+                <img src="https://images.tcdn.com.br/img/img_prod/1272692/lv_e_assim_que_acaba_capa_dura_ed_colecionador_1819_1_e9b28ec32791cc5e9287d142b8065393.jpg" />
+
+                <p class="titulo-livro">É Assim que Acaba</p>
+                <p class="autor-name">Colleen Hoover</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 14,90</span>
+                    <span class="preco">R$ 7,90</span>
+                </div>
+                <p class="info-extra">Idioma: Português</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="a-escolha" data-categoria="romance" data-destaque="populares">
+                <img src="https://m.media-amazon.com/images/I/81htmSSRhXL._AC_UF1000,1000_QL80_.jpg" />
+                <p class="titulo-livro">A Escolha</p>
+                <p class="autor-name">Kiera Cass</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 10,99</span>
+                    <span class="preco">R$ 8,90</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="a-elite" data-categoria="romance" data-destaque="populares">
+                <img src="https://m.media-amazon.com/images/I/91ILPH1tDSL.jpg" />
+                <p class="titulo-livro">A Elite</p>
+                <p class="autor-name">Kiera Cass</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 11,69</span>
+                    <span class="preco">R$ 6,90</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="a-selecao" data-categoria="romance" data-destaque="populares">
+                <img src="https://m.media-amazon.com/images/I/81ql6xkkliL.jpg" />
+                <p class="titulo-livro">A Seleção</p>
+                <p class="autor-name">Kiera Cass</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 8,79</span>
+                    <span class="preco">R$ 5,90</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="a-herdeira" data-categoria="romance">
+                <img src="https://m.media-amazon.com/images/I/915F+LWJeqL._AC_UF1000,1000_QL80_.jpg" />
+                <p class="titulo-livro">A Herdeira</p>
+                <p class="autor-name">Kiera Cass</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 10,99</span>
+                    <span class="preco">R$ 8,99</span>
+                </div>
+                <p class="info-extra">Indioma: Inglês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="a-coroa" data-categoria="romance">
+                <img src="https://m.media-amazon.com/images/I/81RWJslDdDL.jpg" />
+                <p class="titulo-livro">A Coroa</p>
+                <p class="autor-name">Kiera Cass</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 15,34</span>
+                    <span class="preco">R$ 10,90</span>
+                </div>
+                <p class="info-extra">Indioma: Inglês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="era-uma-vez-um-coracao-partido" data-categoria="fantasia" data-destaque="lidos">
+                <img src="https://m.media-amazon.com/images/I/91tgztS06QL.jpg" />
+                <p class="titulo-livro">Era Uma Vez um Coração Partido</p>
+                <p class="autor-name">Stephane Garber</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 14,50</span>
+                    <span class="preco">R$ 11,50</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="a-maldicao-do-verdadeiro-amor" data-categoria="fantasia" data-destaque="lidos">
+                <img src="https://m.media-amazon.com/images/I/91aSfaVMErL.jpg" />
+                <p class="titulo-livro">A Maldicão do Verdadeiro Amor</p>
+                <p class="autor-name">Stephane Garber</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 16,49</span>
+                    <span class="preco">R$ 13,80</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="a-balada-dos-felizes-para-nunca" data-categoria="fantasia" data-destaque="lidos">
+                <img src="https://m.media-amazon.com/images/I/91TuTFpkT1L.jpg" />
+                <p class="titulo-livro">A Balada dos Felizes para Nunca</p>
+                <p class="autor-name">Stephane Garber</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 18,99</span>
+                    <span class="preco">R$ 15,90</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="a-rainha-vermelha" data-categoria="fantasia">
+                <img src="https://m.media-amazon.com/images/I/718rKQisF7L._AC_UF1000,1000_QL80_.jpg" />
+                <p class="titulo-livro">A Rainha Vermelha</p>
+                <p class="autor-name">Victoria Aveyard</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 17,99</span>
+                    <span class="preco">R$ 10,90</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês e Inglês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="coroa-cruel" data-categoria="fantasia">
+                <img src="https://m.media-amazon.com/images/I/81kyDf7pD1L._AC_UF1000,1000_QL80_.jpg" />
+                <p class="titulo-livro">Coroa Cruel</p>
+                <p class="autor-name">Victoria Aveyard</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 14,69</span>
+                    <span class="preco">R$ 8,50</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês e Inglês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="espada-de-vidro" data-categoria="fantasia">
+                <img src="https://m.media-amazon.com/images/I/71Od3CnIndL._AC_UF1000,1000_QL80_.jpg" />
+                <p class="titulo-livro">Espada de Vidro</p>
+                <p class="autor-name">Victoria Aveyard</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 13,70</span>
+                    <span class="preco">R$ 6,50</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês e Inglês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="chama-de-ferro" data-categoria="fantasia" data-destaque="novidades">
+                <img src="https://m.media-amazon.com/images/I/91i+8KU2U5L._AC_UF1000,1000_QL80_.jpg" />
+                <p class="titulo-livro">Chama de Ferro</p>
+                <p class="autor-name">Rebecca Yarros</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 19,90</span>
+                    <span class="preco">R$ 15,50</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês e Inglês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="tempestade-de-onix" data-categoria="fantasia" data-destaque="novidades">
+                <img src="https://m.media-amazon.com/images/I/91A6Xuvs+3L._UF1000,1000_QL80_.jpg" />
+                <p class="titulo-livro">Tempestade de Ônix</p>
+                <p class="autor-name">Rebecca Yarros</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 18,69</span>
+                    <span class="preco">R$ 16,40</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês e Inglês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="assistente-do-vilao" data-categoria="fantasia" data-destaque="novidades">
+                <img src="https://m.media-amazon.com/images/I/81DkKVIavBL.jpg" />
+                <p class="titulo-livro">Assistente di vilão</p>
+                <p class="autor-name">Hannah Nicole Maerhrer</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 17,45</span>
+                    <span class="preco">R$ 14,80</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês, Inglês e Francês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="aprendiz-do-vilao" data-categoria="fantasia" data-destaque="novidades">
+                <img src="https://static.wixstatic.com/media/796451_eb71456aede84acd84d868e96ded0d1d~mv2.jpg/v1/fill/w_290,h_445,al_c,q_80,enc_avif,quality_auto/796451_eb71456aede84acd84d868e96ded0d1d~mv2.jpg" />
+                <p class="titulo-livro">Aprendiz do Vilão</p>
+                <p class="autor-name">Hannah Nicole Maerhrer</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 18,30</span>
+                    <span class="preco">R$ 15,70</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês, Ingês e Francês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="jogos-vorazes" data-categoria="distopia" data-destaque="lidos">
+                <img src="https://m.media-amazon.com/images/I/71WOkspHbOL._SL1500_.jpg" />
+                <p class="titulo-livro">Jogos Vorazes</p>
+                <p class="autor-name">Suzanne Collins</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 25,99</span>
+                    <span class="preco">R$ 20,99</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês, Inglês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="em-chamas" data-categoria="distopia" data-destaque="lidos">
+                <img src="https://m.media-amazon.com/images/I/71YVc7R8ajL._SY425_.jpg" />
+                <p class="titulo-livro">Em Chamas</p>
+                <p class="autor-name">Suzanne Collins</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 40,00</span>
+                    <span class="preco">R$ 31,50</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês, Inglês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="a-esperanca" data-categoria="distopia" data-destaque="lidos">
+                <img src="data:image/webp;base64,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"
+                />
+                <p class="titulo-livro">A Esperança</p>
+                <p class="autor-name">Suzanne Collins</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 39,99</span>
+                    <span class="preco">R$ 35,50</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês, Inglês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="estilhaca-me" data-categoria="distopia" data-destaque="lidos">
+                <img src="data:image/webp;base64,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"
+                />
+                <p class="titulo-livro">Estilhaça-me</p>
+                <p class="autor-name">Tahereh Mafi </p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 30,00</span>
+                    <span class="preco">R$ 22,50</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês, Inglês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+            <div class="livro-card" id="liberta-me" data-categoria="distopia" data-destaque="lidos">
+                <img src="https://thf.bing.com/th/id/OIP.ePA2GOplf3TXtusnm7HvuQHaKp?w=141&h=202&c=7&r=0&o=7&cb=thfc1falcon2&pid=1.7&rm=3" />
+                <p class="titulo-livro">Liberta-me</p>
+                <p class="autor-name">Tahereh Mafi</p>
+                <div class="precos">
+                    <span class="preco-antigo">R$ 28,00</span>
+                    <span class="preco">R$ 25,50</span>
+                </div>
+                <p class="info-extra">Indioma: Portugês, Inglês</p>
+                <p class="info-extra">Formato: PDF • EPUB</p>
+                <button class="btn-comprar">Comprar</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ------------------- -->
+    <!-- CATEGORIAS -->
+    <!-- ------------------- -->
+
+    <section class="categorias">
+
+        <h2>Categorias</h2>
+
+        <div class="categorias-lista">
+
+            <span data-categoria="todos">Todos</span>
+
+            <span data-categoria="romance">Romance</span>
+
+            <span data-categoria="fantasia">Fantasia</span>
+
+            <span data-categoria="distopia">Distopia</span>
+
+        </div>
+
+    </section>
+
+    <!-- ------------------- -->
+    <!-- RODAPÉ -->
+    <!-- ------------------- -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-coluna">
+                <h3>Cosmos Books</h3>
+                <p>
+                    Sua biblioteca virtual para explorar universos através da leitura.
+                </p>
+            </div>
+
+            <div class="footer-coluna">
+                <h3>Contato</h3>
+                <p>📧 contato@cosmosbooks.com</p>
+                <p>📞 (91) 99999-9999</p>
+                <p>📍 Belém - Pará, Brasil</p>
+            </div>
+
+            <div class="footer-coluna">
+                <h3>Fale Conosco</h3>
+                <p>
+                    Tem dúvidas, sugestões ou problemas? Entre em contato conosco e teremos prazer em ajudar.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Cosmos Books - Todos os direitos reservados.</p>
+            <p>Desenvolvido para fins educacionais.</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

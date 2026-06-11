@@ -1,0 +1,569 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --roxo: #2a004d;
+    --preto: #000;
+    --branco: #fff;
+    --amarelo: #ffd60a;
+}
+
+body {
+    background: var(--roxo);
+    color: var(--branco);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 40px;
+    background: #000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 45px;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Marhey', cursive;
+}
+
+nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--amarelo);
+    border-bottom: 2px solid var(--amarelo);
+}
+
+.user-area {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.btn-login {
+    background: #eee;
+    color: black;
+    padding: 7px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.btn-user {
+    background: var(--amarelo);
+    color: black;
+    padding: 7px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 80vh;
+    padding: 40px 20px;
+    background: url('biblioteca.site.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(42, 0, 77, 0.75);
+    top: 0;
+    left: 0;
+}
+
+.hero-content {
+    position: relative;
+    max-width: 700px;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.subtitulo {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 15px 0 25px;
+    color: #ddd;
+}
+
+.search-box {
+    display: flex;
+    background: white;
+    border-radius: 5px;
+    overflow: hidden;
+    border: 3px solid var(--amarelo);
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    font-size: 16px;
+}
+
+.search-box button {
+    background: white;
+    border: none;
+    padding: 0 20px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.descricao {
+    font-size: 15px;
+    color: #ddd;
+    line-height: 1.7;
+}
+
+.destaques {
+    padding: 60px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    height: 120px;
+    background: #3c096c;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    background: #5a189a;
+    transform: scale(1.05);
+}
+
+.loja {
+    padding: 20px;
+}
+
+.livros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 15px;
+}
+
+.livro-card {
+    background: #3c096c;
+    border-radius: 15px;
+    padding: 12px;
+    width: 170px;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.livro-card:hover {
+    transform: translateY(-5px);
+}
+
+.livro-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.titulo-livro {
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.4;
+    margin-top: 8px;
+}
+
+.autor-name {
+    font-size: 13px;
+    color: #ccc;
+}
+
+.btn-comprar {
+    background: var(--amarelo);
+    border: none;
+    padding: 8px;
+    border-radius: 20px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.categorias {
+    padding: 40px;
+}
+
+.categorias-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.categorias-lista span {
+    padding: 10px 20px;
+    border: 2px solid var(--amarelo);
+    border-radius: 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.categorias-lista span:hover {
+    background: var(--amarelo);
+    color: black;
+}
+
+.precos {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+}
+
+.preco-antigo {
+    text-decoration: line-through;
+    color: #aaa;
+    font-size: 13px;
+}
+
+.preco {
+    color: var(--amarelo);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.info-extra {
+    font-size: 13px;
+    color: #ccc;
+    margin: 2px 0;
+}
+
+.footer {
+    background: #000;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer h3 {
+    color: var(--amarelo);
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer p {
+    color: #ccc;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 5px 0;
+}
+
+#sugestoes {
+    background: white;
+    border-radius: 0 0 10px 10px;
+    overflow: hidden;
+    max-width: 700px;
+    margin: auto;
+}
+
+.sugestao {
+    padding: 12px;
+    font-size: 15px;
+    color: black;
+    cursor: pointer;
+    border-bottom: 1px solid #ddd;
+}
+
+.sugestao:hover {
+    background: #f5f5f5;
+}
+
+.livro-destaque {
+    border: 3px solid var(--amarelo);
+    box-shadow: 0 0 20px var(--amarelo);
+}
+
+/* ========================= */
+/* TABLETS — até 1024px      */
+/* ========================= */
+@media (max-width: 1024px) {
+    .header {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 10px 24px;
+    }
+
+    nav {
+        width: 100%;
+        text-align: center;
+        order: 3;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .subtitulo {
+        font-size: 18px;
+    }
+
+    .destaques {
+        padding: 40px 32px;
+    }
+
+    .cards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .card {
+        min-width: 200px;
+        flex: 1 1 200px;
+    }
+
+    .livros {
+        justify-content: center;
+    }
+
+    .livro-card {
+        width: 160px;
+    }
+
+    .categorias {
+        padding: 30px 32px;
+    }
+}
+
+/* ========================= */
+/* CELULAR — até 768px       */
+/* ========================= */
+@media (max-width: 768px) {
+    body {
+        font-size: 20px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+        padding: 12px 16px;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    .logo-text {
+        font-size: 20px;
+    }
+
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 16px;
+        margin: 4px 0;
+        width: 100%;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 20px;
+    }
+
+    .user-area {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .btn-login,
+    .btn-user {
+        flex: 1;
+        text-align: center;
+        max-width: 130px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 50px 16px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .subtitulo {
+        font-size: 16px;
+        margin: 12px 0 20px;
+    }
+
+    .descricao {
+        font-size: 14px;
+    }
+
+    .search-box {
+        flex-direction: row;
+    }
+
+    .search-box input {
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+
+    .search-box button {
+        padding: 0 14px;
+    }
+
+    .destaques,
+    .loja,
+    .categorias {
+        padding: 200px 16px;
+    }
+
+    .cards {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .card {
+        height: 60px;
+        min-width: unset;
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .livros {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .livro-card {
+        width: calc(50% - 8px);
+        max-width: 170px;
+    }
+
+    .titulo-livro {
+        font-size: 14px;
+    }
+
+    .autor-name {
+        font-size: 12px;
+    }
+
+    .preco {
+        font-size: 15px;
+    }
+
+    .btn-comprar {
+        font-size: 13px;
+    }
+
+    .categorias-lista {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .categorias-lista span {
+        font-size: 13px;
+        padding: 8px 16px;
+    }
+
+    .footer h3 {
+        font-size: 16px;
+    }
+
+    .footer p {
+        font-size: 13px;
+    }
+
+    #sugestoes {
+        max-width: 100%;
+    }
+}
+
+/* ========================= */
+/* TELAS GRANDES — 1200px+   */
+/* ========================= */
+@media (min-width: 1200px) {
+    .header {
+        padding: 10px 60px;
+    }
+
+    .destaques {
+        padding: 60px 80px;
+    }
+
+    .loja {
+        padding: 20px 80px;
+    }
+
+    .categorias {
+        padding: 40px 80px;
+    }
+
+    .livros {
+        justify-content: flex-start;
+    }
+
+    .hero-content {
+        max-width: 800px;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .card {
+        height: 130px;
+    }
+}
