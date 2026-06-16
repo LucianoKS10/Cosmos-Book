@@ -87,11 +87,7 @@ nav a:hover {
     text-align: center;
     min-height: 80vh;
     padding: 40px 20px;
-<<<<<<< HEAD
-    background: url('bibliotecasite.png');
-=======
     background: url('biblioteca.png');
->>>>>>> dbeddf1106b40aafcf06350c57dbc12625feb7af
     background-size: cover;
     background-position: center;
 }
